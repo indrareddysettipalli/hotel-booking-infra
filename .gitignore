@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+tfplan
+plan.txt
+infra/envs/*/backend_override.tf
+
+.env
+
+backups/*
+!backups/.gitkeep
